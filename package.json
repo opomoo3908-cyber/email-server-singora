@@ -1,0 +1,12 @@
+{
+  "name": "email-server-singora",
+  "version": "1.0.0",
+  "description": "Email server for Singora PO system",
+  "main": "email-server.js",
+  "scripts": {
+    "start": "node email-server.js"
+  },
+  "dependencies": {
+    "nodemailer": "^6.9.0"
+  }
+}
